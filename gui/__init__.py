@@ -1,0 +1,1 @@
+"""BlackCat Detector GUI package."""
